@@ -1,0 +1,12 @@
+node_modules/
+*.log
+.env
+
+# Generated reports
+sensor_report_*.xlsx
+sensor_raw_*.xlsx
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
